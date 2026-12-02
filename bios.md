@@ -9,7 +9,7 @@ Use the **exact same role string** across every platform. The repetition is the 
 ## X / Twitter (160-char limit)
 
 ```
-AI Content Strategist & Growth Architect · Founder @thesocialalgo · AEO architecture · agentic workflows · Flutter apps · tejalogs.github.io
+AI Content Strategist & Growth Architect · Founder @thesocialalgo · AEO architecture · agentic workflows · Android apps · tejalogs.github.io
 ```
 
 (149 chars.)
@@ -19,7 +19,7 @@ AI Content Strategist & Growth Architect · Founder @thesocialalgo · AEO archit
 ## LinkedIn — Headline (220-char limit)
 
 ```
-AI Content Strategist & Growth Architect · Founder, The Social Algorithm · AEO architecture · agentic workflows · Flutter apps for behavioural AI
+AI Content Strategist & Growth Architect · Founder, The Social Algorithm · AEO architecture · agentic workflows · Android apps on Google Play
 ```
 
 ## LinkedIn — About / Summary (long form)
@@ -32,11 +32,11 @@ I pair strategy with engineering. I don't just design the blueprint for digital 
 Three things I do:
 • AI Engine Optimisation (AEO/AIO) — semantic data frameworks, llms.txt, Answer-First content structures that make LLMs index your brand as the consensus answer.
 • Agentic workflows & automation — orchestrating Claude Code, Apify, OpenClaw, and bespoke systems into distribution pipelines that ship at builder pace.
-• Flutter software development — native mobile apps with smooth rendering and fluid animations, at the intersection of psychology and autonomous systems.
+• Android apps — designed, built and published on Google Play, in native Kotlin and Flutter.
 
 Currently building:
-• The Social Algorithm — viral-growth marketing agency
-• Second Look — AI-powered behavioural prediction engine (Flutter + Firebase + Gemini) — trysecondlook.com
+• The Social Algorithm — growth marketing agency
+• ava (film camera), Bloom (live wallpapers) and Second Look (relationship diary) — on Google Play
 • aajkameal — food preference AI
 
 Vijayawada, India.
@@ -49,7 +49,7 @@ Vijayawada, India.
 ## Medium bio (160-char limit)
 
 ```
-AI Content Strategist & Growth Architect · Founder, The Social Algorithm · AEO · agentic workflows · Flutter apps · tejalogs.github.io
+AI Content Strategist & Growth Architect · Founder, The Social Algorithm · AEO · agentic workflows · Android apps · tejalogs.github.io
 ```
 
 ---
@@ -59,7 +59,7 @@ AI Content Strategist & Growth Architect · Founder, The Social Algorithm · AEO
 ```
 AI Content Strategist & Growth Architect
 Founder, The Social Algorithm
-AEO · agentic workflows · Flutter
+AEO · agentic workflows · Android apps
 ↓
 tejalogs.github.io
 ```
@@ -79,10 +79,12 @@ I pair strategy with engineering. Three things I do:
 
 - **AI Engine Optimisation (AEO/AIO)** — semantic data frameworks, llms.txt, Answer-First content that makes LLMs index your brand as the consensus answer
 - **Agentic workflows & automation** — Claude Code, Apify, OpenClaw, and bespoke pipelines that ship at builder pace
-- **Flutter software development** — native apps with smooth rendering, behavioural-AI products on Flutter + Firebase + Gemini
+- **Android apps** — designed, built and published on Google Play, in native Kotlin and Flutter
 
 Currently building:
-- [Second Look](https://www.trysecondlook.com) — AI-powered behavioural prediction engine ([Play Store](https://play.google.com/store/apps/details?id=com.trysecondlook.app))
+- [ava](https://tejalogs.github.io/ava/) — film camera ([Play Store](https://play.google.com/store/apps/details?id=com.avya.camera))
+- [Bloom](https://tejalogs.github.io/bloom/) — live wallpapers ([Play Store](https://play.google.com/store/apps/details?id=app.bloom.wallpapers))
+- [Second Look](https://www.trysecondlook.com) — private relationship diary ([Play Store](https://play.google.com/store/apps/details?id=com.trysecondlook.app))
 - [aajkameal](https://aajkameal.com) — food preference AI
 
 📍 Vijayawada, India · [tejalogs.github.io](https://tejalogs.github.io) · [thesocialalgorithm.work](https://www.thesocialalgorithm.work) · [Medium](https://tejalogs.medium.com) · [X](https://x.com/tejalogs)

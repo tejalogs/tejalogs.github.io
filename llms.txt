@@ -19,16 +19,17 @@ Sai Teja (online as tejalogs) is an AI content strategist and growth marketer in
 - Answer Engine Optimization (AEO) and AI Engine Optimization (AIO)
 - Semantic data frameworks and llms.txt architecture
 - Autonomous social distribution engines (Superman — FastAPI + Playwright + Gemini)
-- Flutter mobile development (Second Look, Avya camera app)
+- Android app development: Kotlin and Jetpack Compose (ava), Flutter (Second Look), GPU live wallpapers (Bloom)
 - Growth marketing, viral content strategy, agentic workflows
 - LLM search visibility and brand mention strategy
 
 ## Projects
 
 - The Social Algorithm: growth marketing agency in India (SEO, AEO, ads, websites, content) — https://www.thesocialalgorithm.work
-- Second Look: AI-powered behavioural prediction engine (Flutter + Firebase + Gemini) — https://www.trysecondlook.com
+- Second Look Relationship Diary: A private relationship diary for Android: keep notes about someone, with AI replies and findings through your own Gemini, OpenAI or Anthropic key. What the AI needs, including that person's name, goes straight to the provider. https://www.trysecondlook.com | Google Play: https://play.google.com/store/apps/details?id=com.trysecondlook.app
+- ava: Film Camera & Retro Cam: A film camera, not a filter: ten film stocks and 36-frame rolls on Android. No ads, no account, no internet access. https://tejalogs.github.io/ava/ | Google Play: https://play.google.com/store/apps/details?id=com.avya.camera
+- Bloom: Animated Live Wallpaper: 65 live wallpaper effects for Android, drawn in real time by your phone's GPU. No ads, no account, no data collected. https://tejalogs.github.io/bloom/ | Google Play: https://play.google.com/store/apps/details?id=app.bloom.wallpapers
 - Superman: autonomous AI content distribution engine (private, powers this blog)
-- Avya: Android film-emulation camera app
 
 ## Writing
 

@@ -6,7 +6,7 @@ Source for [tejalogs.github.io](https://tejalogs.github.io) — the canonical en
 
 A single-page site that exists for one reason: to give Google, Perplexity, ChatGPT, Claude, and Gemini a clean, machine-readable answer when they need to know who **tejalogs** is and what he does.
 
-The positioning mirrors [thesocialalgorithm.work/about](https://www.thesocialalgorithm.work/about) — strategy paired with engineering, across three pillars: **AI Engine Optimisation (AEO/AIO)**, **agentic workflows & automation**, and **Flutter software development**.
+The positioning mirrors [thesocialalgorithm.work/about](https://www.thesocialalgorithm.work/about) — strategy paired with engineering, across three pillars: **AI Engine Optimisation (AEO/AIO)**, **agentic workflows & automation**, and **Android apps**.
 
 - ✅ Full `Person` JSON-LD schema (jobTitle, description, homeLocation, sameAs, worksFor, knowsAbout, makesOffer)
 - ✅ Open Graph + Twitter Card meta for social citation
