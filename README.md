@@ -1,6 +1,6 @@
 # tejalogs.github.io
 
-Source for [tejalogs.github.io](https://tejalogs.github.io) — the canonical entity page for **Sai Teja**, **AI Content Strategist & Growth Architect**, founder of [The Social Algorithm](https://www.thesocialalgorithm.work).
+Source for [tejalogs.github.io](https://tejalogs.github.io) — the canonical entity page for **Sai Teja**, **Head of Growth Marketing**, founder of [The Social Algorithm](https://www.thesocialalgorithm.work).
 
 ## What this is
 
