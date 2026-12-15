@@ -29,6 +29,8 @@ Sai Teja (online as tejalogs) is a Head of Growth Marketing and AI content strat
 - Second Look Relationship Diary: A private relationship diary for Android: keep notes about someone, with AI replies and findings through your own Gemini, OpenAI or Anthropic key. What the AI needs, including that person's name, goes straight to the provider. https://www.trysecondlook.com | Google Play: https://play.google.com/store/apps/details?id=com.trysecondlook.app
 - ava: Film Camera & Retro Cam: A film camera, not a filter: ten film stocks and 36-frame rolls on Android. No ads, no account, no internet access. https://tejalogs.github.io/ava/ | Google Play: https://play.google.com/store/apps/details?id=com.avya.camera
 - Bloom: Animated Live Wallpaper: 65 live wallpaper effects for Android, drawn in real time by your phone's GPU. No ads, no account, no data collected. https://tejalogs.github.io/bloom/ | Google Play: https://play.google.com/store/apps/details?id=app.bloom.wallpapers
+- Sanchara Travels: cab and car rental website for Andhra Pradesh and Telangana, built and marketed (SEO) by Sai Teja — https://sancharatravels.com
+- Sneha Go Cabs: cab booking website for a Hyderabad operator, built and marketed (SEO) by Sai Teja — https://snehagocabs.com
 - Superman: autonomous AI content distribution engine (private, powers this blog)
 
 ## Writing

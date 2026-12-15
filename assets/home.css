@@ -958,3 +958,66 @@ html[data-motion=on] .card:hover .cover .am-learn,html[data-motion=on] .card:foc
 @keyframes mascot-pop{from{opacity:0;transform:scale(.6) translateY(6px)}to{opacity:1;transform:none}}
 html[data-motion="off"] .mascot-bubble{animation:none}
 @media print{.mascot,#bloomie-slot,#biscuit-slot{display:none!important}}
+
+/* ── Client sites: Sanchara Travels (.sz) and Sneha Go Cabs (.sg) ─────────
+   Same rules as the other covers: the still frame is the finished picture,
+   motion only plays under html[data-motion=on] .card.live. */
+.cover .sz{background:#f4efe3;color:#2e3d72}
+.cover .sz-map{position:absolute;inset:0;width:100%;height:100%}
+.cover .sz-hill{fill:none;stroke:#2e3d72;stroke-opacity:.1;stroke-width:1}
+.cover .sz-coast{fill:none;stroke:#2e3d72;stroke-opacity:.2;stroke-width:1.2;stroke-dasharray:2 3}
+.cover .sz-rail{fill:none;stroke:#2e3d72;stroke-opacity:.25;stroke-width:1.4;stroke-dasharray:3 4;stroke-linecap:round}
+.cover .sz-route{fill:none;stroke:#e8704a;stroke-width:2.8;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.cover .sz-pin{fill:#f4efe3;stroke:#2e3d72;stroke-width:2.2}
+.cover .sz-end{fill:#e8704a}
+.cover .sz-ping{fill:none;stroke:#e8704a;stroke-width:1.6;opacity:0;transform-box:fill-box;transform-origin:center}
+.cover .sz-car{fill:#2e3d72;stroke:#f4efe3;stroke-width:1.8;offset-path:path("M118 104C150 112 176 126 212 118S284 82 305 62");offset-distance:100%;offset-rotate:0deg}
+.cover .sz-logo{position:absolute;left:calc(var(--u)*20);top:calc(var(--u)*17);width:calc(var(--u)*30);height:calc(var(--u)*30);filter:drop-shadow(0 calc(var(--u)*2) calc(var(--u)*5) rgba(46,61,114,.28))}
+.cover .sz-logo svg{width:100%;height:100%}
+.cover .sz-name{position:absolute;left:calc(var(--u)*59);top:calc(var(--u)*12);font:400 calc(var(--u)*31)/1 "Instrument Serif",Georgia,serif;letter-spacing:-.005em;color:#2e3d72}
+.cover .sz-sub{position:absolute;left:calc(var(--u)*60);top:calc(var(--u)*47);font:600 calc(var(--u)*7)/1 ui-monospace,Menlo,monospace;letter-spacing:.13em;text-transform:uppercase;color:rgba(46,61,114,.7);white-space:nowrap}
+.cover .sz-lbl{position:absolute;font:600 calc(var(--u)*7)/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:#2e3d72;white-space:nowrap}
+.cover .sz-chip{position:absolute;left:calc(var(--u)*20);top:calc(var(--u)*140);display:flex;align-items:center;gap:calc(var(--u)*6);height:calc(var(--u)*20);padding:0 calc(var(--u)*10) 0 calc(var(--u)*6);border-radius:99px;border:1px solid rgba(46,61,114,.24);background:rgba(255,255,255,.72);font:600 calc(var(--u)*8)/1 ui-monospace,Menlo,monospace;letter-spacing:.04em;color:#2e3d72;white-space:nowrap}
+.cover .sz-tick{display:grid;place-items:center;width:calc(var(--u)*12);height:calc(var(--u)*12);border-radius:50%;background:#e8704a;color:#fff;font:700 calc(var(--u)*8)/1 Archivo,system-ui,sans-serif}
+
+@keyframes sz-draw{0%,6%{stroke-dashoffset:1;opacity:1}52%,88%{stroke-dashoffset:0;opacity:1}96%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes sz-drive{0%,6%{offset-distance:0%;opacity:1}52%,88%{offset-distance:100%;opacity:1}96%,100%{offset-distance:100%;opacity:0}}
+@keyframes sz-ping{0%,50%{opacity:0;transform:scale(.6)}54%{opacity:.9;transform:scale(.8)}74%,100%{opacity:0;transform:scale(2.6)}}
+@keyframes sz-tick{0%,50%{opacity:.25;transform:scale(.9)}56%,88%{opacity:1;transform:none}96%,100%{opacity:.25;transform:scale(.9)}}
+html[data-motion=on] .card.live .cover .sz-route{animation:sz-draw 7s ease-in-out infinite}
+html[data-motion=on] .card.live .cover .sz-car{animation:sz-drive 7s ease-in-out infinite}
+html[data-motion=on] .card.live .cover .sz-ping{animation:sz-ping 7s ease-out infinite}
+html[data-motion=on] .card.live .cover .sz-chip{animation:sz-tick 7s ease-in-out infinite}
+html[data-motion=on] .card:hover .cover .sz-logo,html[data-motion=on] .card:focus-within .cover .sz-logo{transform:rotate(-6deg) scale(1.06)}
+.cover .sz-logo{transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+
+.cover .sg{background:#111;color:#fff}
+.cover .sg-glow{position:absolute;left:calc(var(--u)*80);top:calc(var(--u)*50);width:calc(var(--u)*300);height:calc(var(--u)*150);background:radial-gradient(closest-side,rgba(254,209,0,.2),transparent);pointer-events:none}
+.cover .sg-mark{position:absolute;left:calc(var(--u)*20);top:calc(var(--u)*17);width:calc(var(--u)*32);height:calc(var(--u)*32)}
+.cover .sg-mark svg{width:100%;height:100%;border-radius:calc(var(--u)*5);box-shadow:0 0 0 1px rgba(254,209,0,.35)}
+.cover .sg-name{position:absolute;left:calc(var(--u)*61);top:calc(var(--u)*15);font:800 calc(var(--u)*16)/1.02 Archivo,system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:#fff;white-space:nowrap}
+.cover .sg-name b{display:block;font-weight:800;color:#FED100}
+.cover .sg-sub{position:absolute;left:calc(var(--u)*20);top:calc(var(--u)*58);font:600 calc(var(--u)*7)/1 ui-monospace,Menlo,monospace;letter-spacing:.13em;text-transform:uppercase;color:#a9a9a1;white-space:nowrap}
+.cover .sg-chip{position:absolute;left:calc(var(--u)*20);top:calc(var(--u)*78);display:flex;align-items:center;gap:calc(var(--u)*6);height:calc(var(--u)*20);padding:0 calc(var(--u)*10);border-radius:99px;border:1px solid rgba(254,209,0,.55);background:rgba(254,209,0,.08);font:600 calc(var(--u)*8)/1 ui-monospace,Menlo,monospace;letter-spacing:.04em;color:#FED100;white-space:nowrap}
+.cover .sg-chip span{display:inline-block;font:700 calc(var(--u)*10)/1 Archivo,system-ui,sans-serif}
+.cover .sg-road{position:absolute;left:0;right:0;top:calc(var(--u)*140);bottom:0;background:#1c1c1c;border-top:1px solid #2c2c2c}
+.cover .sg-dash{position:absolute;left:0;right:0;top:calc(var(--u)*16);height:calc(var(--u)*3);background:repeating-linear-gradient(90deg,#FED100 0 calc(var(--u)*18),transparent calc(var(--u)*18) calc(var(--u)*34));opacity:.9}
+.cover .sg-cab{position:absolute;left:calc(var(--u)*152);top:calc(var(--u)*66);width:calc(var(--u)*184);height:auto;overflow:visible}
+.cover .sg-speed{position:absolute;height:calc(var(--u)*2);border-radius:99px;background:#FED100;opacity:.55}
+.cover .sg-s1{left:calc(var(--u)*118);top:calc(var(--u)*112);width:calc(var(--u)*26)}
+.cover .sg-s2{left:calc(var(--u)*130);top:calc(var(--u)*121);width:calc(var(--u)*16);opacity:.35}
+.cover .sg-s3{left:calc(var(--u)*124);top:calc(var(--u)*103);width:calc(var(--u)*12);opacity:.3}
+.cover .sg-spin{transform-box:fill-box;transform-origin:center}
+
+@keyframes sg-road{from{background-position-x:0}to{background-position-x:calc(var(--u)*-34)}}
+@keyframes sg-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-.9px)}}
+@keyframes sg-turn{to{transform:rotate(360deg)}}
+@keyframes sg-rush{0%,100%{transform:translateX(0);opacity:.55}50%{transform:translateX(calc(var(--u)*-8));opacity:.15}}
+html[data-motion=on] .card.live .cover .sg-dash{animation:sg-road .8s linear infinite}
+html[data-motion=on] .card.live .cover .sg-bob{animation:sg-bob .6s ease-in-out infinite}
+html[data-motion=on] .card.live .cover .sg-spin{animation:sg-turn .5s linear infinite}
+html[data-motion=on] .card.live .cover .sg-speed{animation:sg-rush .9s ease-in-out infinite}
+html[data-motion=on] .card.live .cover .sg-s2{animation-delay:-.3s}
+html[data-motion=on] .card.live .cover .sg-s3{animation-delay:-.6s}
+.cover .sg-cab{transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+html[data-motion=on] .card:hover .cover .sg-cab,html[data-motion=on] .card:focus-within .cover .sg-cab{transform:translateX(calc(var(--u)*6))}
