@@ -53,7 +53,7 @@
 
 <p class="brand">AVA</p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective: 14 November 2026</p>
+<p class="meta">Effective: 19 December 2026</p>
 
 <p>
   Ava is a film-emulation camera app for Android, package <code>com.avya.camera</code>,
@@ -68,8 +68,8 @@
     and it sends nothing off your phone — it does not hold Android's internet permission,
     so it cannot upload anything. Two things are worth knowing anyway. Photos and clips stay
     in Ava unless you choose to copy them to your device's normal photo gallery, and once a
-    copy is there, any cloud photo backup you already use will upload it the same way it
-    uploads everything else you shoot. And the place name Ava prints under
+    copy is there, other apps you have chosen, such as a backup app, can see it like any other
+    photo. And the place name Ava prints under
     each photo is part of the film stock's fiction, not a reading of where you are.
   </p>
 </div>
@@ -131,14 +131,16 @@
 <p>
   Captions are the only thing here you type; everything else in that list is your
   photographs, which are personal in themselves. Ava never writes a caption for you, and
-  nothing analyses one or sends it anywhere on its own. A caption is shown in your diary and
-  included as text when you share.
+  nothing analyses one or sends it anywhere on its own. A caption is shown only in your diary; it is
+  not sent when you share a photo or clip.
 </p>
 
 <h2>The copy in your gallery</h2>
 <p>
   Ava copies a photo or clip into your device's shared photo library <strong>only when you
-  ask it to</strong>. The Gallery switch at the top of the diary is off unless you turn it on.
+  ask it to</strong>. The Gallery switch at the top of the diary is off unless you turn it on,
+  and it has three positions: Off, Ava album (on Android 10 and later, a folder named <code>Ava</code>) and Camera roll
+  (your device's main <code>DCIM/Camera</code> folder). Tapping it moves to the next position.
   The first time you take a photo while the switch is off, Ava asks once whether to keep a copy
   of every photo. Keep copies turns the switch on and also copies the photo the question is
   showing; Not now leaves the switch off, and Ava does not ask again. If you go back without
@@ -160,15 +162,17 @@
   own reference; it does not read the rest of your library.
 </p>
 <p>
-  On Android 10 and later the copy goes into a folder named <code>Ava</code> — under Pictures
-  for photos, Movies for clips. On Android 9 and earlier Ava does not set a folder, so the
-  copy lands wherever your device files it. Each copy is named for the app and the moment it
+  On Android 10 and later the copy goes either into a folder named <code>Ava</code> (under Pictures
+  for photos, Movies for clips) or, when Camera roll is chosen, into your device's main
+  <code>DCIM/Camera</code> folder. On Android 9 and earlier Ava does not choose a folder for Ava album copies: your device
+  files them wherever it keeps new pictures and videos, so there may be no <code>Ava</code> folder to find. Ava places Camera roll copies in
+  <code>DCIM/Camera</code> where permitted and otherwise lets your device file the copy. Each copy is named for the app and the moment it
   was taken — <code>Ava_</code> followed by that time in milliseconds (for a clip, the moment it started recording).
 </p>
 <p>
   That copy is an ordinary picture in your photo library. Any app you have given access to
-  your media can see it, including its filename. If you have a cloud photo backup switched on,
-  that service will back it up like any other photo you take. <strong>Ava itself uploads
+  your media can see it, including its filename, so any other app you have chosen, such as a
+  backup app, can see it like any other photo. <strong>Ava itself uploads
   nothing</strong> — but this is the point where your photos become reachable by software
   other than Ava, so it is the most important sentence on this page.
 </p>
@@ -308,8 +312,8 @@
 <h2>Sharing</h2>
 <p>
   When you share a photo or clip, Ava hands the app you choose a read-only handle to that one
-  file, plus your caption if you wrote one. Every share also appends the text
-  <code>#AvaCamera</code>, whether or not you wrote a caption. Once the file reaches the app you
+  file. That is all it sends: the file only, with no caption and no hashtag, even if you wrote a
+  caption in your diary. Once the file reaches the app you
   picked, that app's own privacy policy governs what happens to it. Ava has no part in it and
   no way to reach it afterwards.
 </p>
