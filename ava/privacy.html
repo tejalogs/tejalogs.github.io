@@ -53,7 +53,7 @@
 
 <p class="brand">AVA</p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective: 19 December 2026</p>
+<p class="meta">Effective: 27 December 2026</p>
 
 <p>
   Ava is a film-emulation camera app for Android, package <code>com.avya.camera</code>,
@@ -110,14 +110,16 @@
     that remember where you are in the app: whether you have finished the intro, whether Ava has
     asked you for the camera or microphone and whether you turned it down, whether it has asked
     about keeping gallery copies, whether it has shown its dim-light tip, whether it has asked
-    you for a rating, and how many times you have tapped Share on a photo or clip. All of it is a few
-    dozen bytes, none of it identifies you, and none of it leaves the phone.
+    you for a rating, how many times you have tapped Share on a photo or clip, how far a copy of
+    your whole diary to the gallery has come, and which camera settings work on your phone. All of it is a few
+    hundred bytes, none of it identifies you, and none of it leaves the phone.
   </li>
   <li>
     <strong>Temporary capture files</strong> — while a photo is being developed or a clip is
-    being recorded, the work-in-progress file sits in Ava's cache and is deleted immediately
-    afterwards. If a capture is interrupted, a file can be left behind there; clearing the
-    app's cache or uninstalling removes it.
+    being recorded, the work-in-progress file is kept in Ava's private storage, and it goes as
+    soon as the finished photo or clip is safely in your diary. If that is interrupted, by a
+    dead battery for example, Ava finishes it the next time you open the app. Clearing Ava's
+    storage or uninstalling removes it.
   </li>
   <li>
     <strong>A small problem log</strong> — a short note of errors the app ran into, such as a
@@ -139,7 +141,7 @@
 <p>
   Ava copies a photo or clip into your device's shared photo library <strong>only when you
   ask it to</strong>. The Gallery switch at the top of the diary is off unless you turn it on,
-  and it has three positions: Off, Ava album (on Android 10 and later, a folder named <code>Ava</code>) and Camera roll
+  and it has three positions: Off, Ava album (a folder named <code>Ava</code>) and Camera roll
   (your device's main <code>DCIM/Camera</code> folder). Tapping it moves to the next position.
   The first time you take a photo while the switch is off, Ava asks once whether to keep a copy
   of every photo. Keep copies turns the switch on and also copies the photo the question is
@@ -147,8 +149,9 @@
   answering, it asks again after your next photo. On Android 9 and earlier, Keep copies first asks
   for the storage permission below: the photo is copied only if you allow it, and if you decline,
   the switch goes back off and nothing is copied. While it is on, every new photo and clip is copied there as it is taken. With it off, you can
-  still copy any single photo or clip with Save in the photo viewer. Turning the switch on or
-  off does not copy or remove anything you have already taken.
+  still copy any single photo or clip with Save in the photo viewer. If Ava already holds photos
+  or clips when you turn the switch on, it asks whether to copy those too. Turning it off
+  removes nothing.
 </p>
 <p>
   Versions of Ava before 2.0.3 tried to copy every photo and clip to the gallery automatically.
@@ -162,11 +165,11 @@
   own reference; it does not read the rest of your library.
 </p>
 <p>
-  On Android 10 and later the copy goes either into a folder named <code>Ava</code> (under Pictures
-  for photos, Movies for clips) or, when Camera roll is chosen, into your device's main
-  <code>DCIM/Camera</code> folder. On Android 9 and earlier Ava does not choose a folder for Ava album copies: your device
-  files them wherever it keeps new pictures and videos, so there may be no <code>Ava</code> folder to find. Ava places Camera roll copies in
-  <code>DCIM/Camera</code> where permitted and otherwise lets your device file the copy. Each copy is named for the app and the moment it
+  The copy goes either into a folder named <code>Ava</code> (under Pictures for photos, Movies
+  for clips) or, when Camera roll is chosen, into your device's main <code>DCIM/Camera</code>
+  folder. On Android 9 and earlier, if that folder cannot be made, your device files the copy
+  wherever it keeps new pictures and videos; versions of Ava up to 2.0.14 always left Ava album
+  copies there. Each copy is named for the app and the moment it
   was taken — <code>Ava_</code> followed by that time in milliseconds (for a clip, the moment it started recording).
 </p>
 <p>
@@ -186,8 +189,9 @@
   <strong>Until a photo or clip has a gallery copy, Ava's diary holds the only copy.</strong>
   Ava keeps no backup of its own and is excluded from Android's backup and phone-to-phone
   transfer, so uninstalling Ava, clearing its storage or moving to a new phone loses it.
-  Turning the Gallery switch on copies only what you take from then on; save earlier photos one
-  at a time from the viewer. If an automatic copy fails while the switch is on, Ava says so.
+  Turning the Gallery switch on copies what you take from then on, and what you took before only
+  if you say yes when Ava asks. You can also save a whole roll from its contact sheet, or one photo
+  or clip at a time from the viewer. If an automatic copy fails while the switch is on, Ava says so.
 </p>
 
 <h2>Permissions</h2>
@@ -383,8 +387,9 @@
   To decide how large a photo it can process, Ava reads how much memory your phone has and how
   large an image its graphics hardware can handle. It also reads your system animation setting
   so it can respect "remove animations". These are read while the app runs, are used only for
-  that purpose and are not stored. The camera library Ava is built on also checks your phone's
-  make and model against its own list of known hardware quirks. None of these are identifiers:
+  that purpose and are not stored. Ava and the camera library it is built on also check your
+  phone's make, model and system version against lists of phones whose cameras need special care,
+  and Ava remembers which camera settings worked on yours. None of these are identifiers:
   Ava reads no device ID, no advertising ID, and no hardware serial number of any kind.
 </p>
 <p>
